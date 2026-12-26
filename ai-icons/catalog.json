@@ -1,0 +1,4000 @@
+{
+  "upstream": "@lobehub/icons-static-svg@1.107.0",
+  "styles": [
+    {
+      "id": "01-geometric",
+      "name": "极简几何",
+      "description": "规则块面、折线、负空间、强轮廓。"
+    },
+    {
+      "id": "02-outline",
+      "name": "线性描边",
+      "description": "结构线、线框、勾勒轮廓，技术感与轻量质感。"
+    },
+    {
+      "id": "03-interlocking",
+      "name": "环绕与交织",
+      "description": "曲线或模块互锁、环形、连续与连接。"
+    },
+    {
+      "id": "04-radiant",
+      "name": "放射星芒",
+      "description": "中心扩散、星形、光芒、聚合符号。"
+    },
+    {
+      "id": "05-letterform",
+      "name": "字母与字标",
+      "description": "以首字母、缩写、定制字形建立品牌识别。"
+    },
+    {
+      "id": "06-organic",
+      "name": "有机抽象",
+      "description": "豆形、液滴、叶片、圆润的不规则轮廓。"
+    },
+    {
+      "id": "07-pictorial",
+      "name": "具象与扁平吉祥物",
+      "description": "动物、机器人、实物或剪影，亲和且便于记忆。"
+    },
+    {
+      "id": "08-pixel",
+      "name": "像素与复古数字",
+      "description": "方格、阶梯、复古像素和数字标记。"
+    },
+    {
+      "id": "09-emblem",
+      "name": "插画与复杂徽记",
+      "description": "人物线描、细节丰富的纹理与装饰。"
+    },
+    {
+      "id": "10-3d-mascot",
+      "name": "拟物立体卡通",
+      "description": "体积光、实体材质、细致表情与可分层动画。"
+    }
+  ],
+  "total_brands": 360,
+  "svg_count": 1001,
+  "entries": [
+    {
+      "id": "ace",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "ace.svg",
+      "variants": [
+        "ace-text.svg",
+        "ace.svg"
+      ]
+    },
+    {
+      "id": "adobe",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "adobe-color.svg",
+      "variants": [
+        "adobe-color.svg",
+        "adobe-text.svg",
+        "adobe.svg"
+      ]
+    },
+    {
+      "id": "adobefirefly",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "adobefirefly-color.svg",
+      "variants": [
+        "adobefirefly-color.svg",
+        "adobefirefly-text.svg",
+        "adobefirefly.svg"
+      ]
+    },
+    {
+      "id": "agentvoice",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "agentvoice-color.svg",
+      "variants": [
+        "agentvoice-color.svg",
+        "agentvoice-text.svg",
+        "agentvoice.svg"
+      ]
+    },
+    {
+      "id": "agnesai",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "agnesai.svg",
+      "variants": [
+        "agnesai-text.svg",
+        "agnesai.svg"
+      ]
+    },
+    {
+      "id": "agui",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "agui.svg",
+      "variants": [
+        "agui-text.svg",
+        "agui.svg"
+      ]
+    },
+    {
+      "id": "ai2",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "ai2-color.svg",
+      "variants": [
+        "ai2-color.svg",
+        "ai2-text.svg",
+        "ai2.svg"
+      ]
+    },
+    {
+      "id": "ai21",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "ai21.svg",
+      "variants": [
+        "ai21-brand-color.svg",
+        "ai21-brand.svg",
+        "ai21-text.svg",
+        "ai21.svg"
+      ]
+    },
+    {
+      "id": "ai302",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "ai302-color.svg",
+      "variants": [
+        "ai302-color.svg",
+        "ai302-text.svg",
+        "ai302.svg"
+      ]
+    },
+    {
+      "id": "ai360",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "ai360-color.svg",
+      "variants": [
+        "ai360-color.svg",
+        "ai360-text.svg",
+        "ai360.svg"
+      ]
+    },
+    {
+      "id": "aihubmix",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "aihubmix-color.svg",
+      "variants": [
+        "aihubmix-color.svg",
+        "aihubmix-text.svg",
+        "aihubmix.svg"
+      ]
+    },
+    {
+      "id": "aimass",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "aimass-color.svg",
+      "variants": [
+        "aimass-color.svg",
+        "aimass-text.svg",
+        "aimass.svg"
+      ]
+    },
+    {
+      "id": "aimlapi",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "aimlapi.svg",
+      "variants": [
+        "aimlapi-text.svg",
+        "aimlapi.svg"
+      ]
+    },
+    {
+      "id": "aionlabs",
+      "primary_style": "09-emblem",
+      "alternate_styles": [],
+      "preferred": "aionlabs-color.svg",
+      "variants": [
+        "aionlabs-color.svg",
+        "aionlabs-text.svg",
+        "aionlabs.svg"
+      ]
+    },
+    {
+      "id": "airjelly",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "airjelly-color.svg",
+      "variants": [
+        "airjelly-color.svg",
+        "airjelly-text.svg",
+        "airjelly.svg"
+      ]
+    },
+    {
+      "id": "aistudio",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "aistudio.svg",
+      "variants": [
+        "aistudio-text.svg",
+        "aistudio.svg"
+      ]
+    },
+    {
+      "id": "akashchat",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "akashchat-color.svg",
+      "variants": [
+        "akashchat-color.svg",
+        "akashchat-text.svg",
+        "akashchat.svg"
+      ]
+    },
+    {
+      "id": "alephalpha",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "alephalpha.svg",
+      "variants": [
+        "alephalpha-text.svg",
+        "alephalpha.svg"
+      ]
+    },
+    {
+      "id": "alibaba",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "alibaba-color.svg",
+      "variants": [
+        "alibaba-brand-color.svg",
+        "alibaba-brand.svg",
+        "alibaba-color.svg",
+        "alibaba-text-cn.svg",
+        "alibaba-text.svg",
+        "alibaba.svg"
+      ]
+    },
+    {
+      "id": "alibabacloud",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "alibabacloud-color.svg",
+      "variants": [
+        "alibabacloud-color.svg",
+        "alibabacloud-text-cn.svg",
+        "alibabacloud-text.svg",
+        "alibabacloud.svg"
+      ]
+    },
+    {
+      "id": "amdradeoncloud",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "amdradeoncloud-color.svg",
+      "variants": [
+        "amdradeoncloud-color.svg",
+        "amdradeoncloud-text.svg",
+        "amdradeoncloud.svg"
+      ]
+    },
+    {
+      "id": "amp",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "amp-color.svg",
+      "variants": [
+        "amp-color.svg",
+        "amp-text.svg",
+        "amp.svg"
+      ]
+    },
+    {
+      "id": "anspire",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "anspire-color.svg",
+      "variants": [
+        "anspire-color.svg",
+        "anspire-text.svg",
+        "anspire.svg"
+      ]
+    },
+    {
+      "id": "antgroup",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "antgroup-color.svg",
+      "variants": [
+        "antgroup-brand-color.svg",
+        "antgroup-brand.svg",
+        "antgroup-color.svg",
+        "antgroup-text-cn.svg",
+        "antgroup-text.svg",
+        "antgroup.svg"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "anthropic.svg",
+      "variants": [
+        "anthropic-text.svg",
+        "anthropic.svg"
+      ]
+    },
+    {
+      "id": "antigravity",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "antigravity-color.svg",
+      "variants": [
+        "antigravity-color.svg",
+        "antigravity-text.svg",
+        "antigravity.svg"
+      ]
+    },
+    {
+      "id": "anyscale",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "anyscale-color.svg",
+      "variants": [
+        "anyscale-color.svg",
+        "anyscale-text.svg",
+        "anyscale.svg"
+      ]
+    },
+    {
+      "id": "apertis",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "apertis-color.svg",
+      "variants": [
+        "apertis-color.svg",
+        "apertis-text.svg",
+        "apertis.svg"
+      ]
+    },
+    {
+      "id": "apple",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "apple.svg",
+      "variants": [
+        "apple-text.svg",
+        "apple.svg"
+      ]
+    },
+    {
+      "id": "appwrite",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "appwrite-color.svg",
+      "variants": [
+        "appwrite-color.svg",
+        "appwrite-text.svg",
+        "appwrite.svg"
+      ]
+    },
+    {
+      "id": "arcee",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "arcee-color.svg",
+      "variants": [
+        "arcee-color.svg",
+        "arcee-text.svg",
+        "arcee.svg"
+      ]
+    },
+    {
+      "id": "askverdict",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "askverdict-color.svg",
+      "variants": [
+        "askverdict-color.svg",
+        "askverdict-text.svg",
+        "askverdict.svg"
+      ]
+    },
+    {
+      "id": "assemblyai",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "assemblyai-color.svg",
+      "variants": [
+        "assemblyai-color.svg",
+        "assemblyai-text.svg",
+        "assemblyai.svg"
+      ]
+    },
+    {
+      "id": "atlascloud",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "atlascloud.svg",
+      "variants": [
+        "atlascloud-text.svg",
+        "atlascloud.svg"
+      ]
+    },
+    {
+      "id": "automatic",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "automatic-color.svg",
+      "variants": [
+        "automatic-color.svg",
+        "automatic-text.svg",
+        "automatic.svg"
+      ]
+    },
+    {
+      "id": "aws",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "aws-color.svg",
+      "variants": [
+        "aws-brand-color.svg",
+        "aws-brand.svg",
+        "aws-color.svg",
+        "aws-text.svg",
+        "aws.svg"
+      ]
+    },
+    {
+      "id": "aya",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "aya-color.svg",
+      "variants": [
+        "aya-color.svg",
+        "aya-text.svg",
+        "aya.svg"
+      ]
+    },
+    {
+      "id": "azure",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "azure-color.svg",
+      "variants": [
+        "azure-color.svg",
+        "azure-text.svg",
+        "azure.svg"
+      ]
+    },
+    {
+      "id": "azureai",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "azureai-color.svg",
+      "variants": [
+        "azureai-color.svg",
+        "azureai-text.svg",
+        "azureai.svg"
+      ]
+    },
+    {
+      "id": "baai",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "baai.svg",
+      "variants": [
+        "baai-text.svg",
+        "baai.svg"
+      ]
+    },
+    {
+      "id": "baichuan",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "baichuan-color.svg",
+      "variants": [
+        "baichuan-color.svg",
+        "baichuan-text.svg",
+        "baichuan.svg"
+      ]
+    },
+    {
+      "id": "baidu",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "baidu-color.svg",
+      "variants": [
+        "baidu-brand-color.svg",
+        "baidu-brand.svg",
+        "baidu-color.svg",
+        "baidu-text-cn.svg",
+        "baidu-text.svg",
+        "baidu.svg"
+      ]
+    },
+    {
+      "id": "baiducloud",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "baiducloud-color.svg",
+      "variants": [
+        "baiducloud-color.svg",
+        "baiducloud-text.svg",
+        "baiducloud.svg"
+      ]
+    },
+    {
+      "id": "bailian",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "bailian-color.svg",
+      "variants": [
+        "bailian-color.svg",
+        "bailian-text.svg",
+        "bailian.svg"
+      ]
+    },
+    {
+      "id": "baseten",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "baseten.svg",
+      "variants": [
+        "baseten-text.svg",
+        "baseten.svg"
+      ]
+    },
+    {
+      "id": "bedrock",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "bedrock-color.svg",
+      "variants": [
+        "bedrock-color.svg",
+        "bedrock-text.svg",
+        "bedrock.svg"
+      ]
+    },
+    {
+      "id": "bfl",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "bfl.svg",
+      "variants": [
+        "bfl-text.svg",
+        "bfl.svg"
+      ]
+    },
+    {
+      "id": "bilibili",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "bilibili-color.svg",
+      "variants": [
+        "bilibili-color.svg",
+        "bilibili-text.svg",
+        "bilibili.svg"
+      ]
+    },
+    {
+      "id": "bilibiliindex",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "bilibiliindex.svg",
+      "variants": [
+        "bilibiliindex-text.svg",
+        "bilibiliindex.svg"
+      ]
+    },
+    {
+      "id": "bing",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "bing-color.svg",
+      "variants": [
+        "bing-color.svg",
+        "bing-text.svg",
+        "bing.svg"
+      ]
+    },
+    {
+      "id": "bocha",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "bocha-color.svg",
+      "variants": [
+        "bocha-color.svg",
+        "bocha-text.svg",
+        "bocha.svg"
+      ]
+    },
+    {
+      "id": "brave",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "brave-color.svg",
+      "variants": [
+        "brave-color.svg",
+        "brave-text.svg",
+        "brave.svg"
+      ]
+    },
+    {
+      "id": "briaai",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "briaai-color.svg",
+      "variants": [
+        "briaai-color.svg",
+        "briaai-text.svg",
+        "briaai.svg"
+      ]
+    },
+    {
+      "id": "browserless",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "browserless.svg",
+      "variants": [
+        "browserless-text.svg",
+        "browserless.svg"
+      ]
+    },
+    {
+      "id": "burncloud",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "burncloud-color.svg",
+      "variants": [
+        "burncloud-color.svg",
+        "burncloud-text.svg",
+        "burncloud.svg"
+      ]
+    },
+    {
+      "id": "bytedance",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "bytedance-color.svg",
+      "variants": [
+        "bytedance-brand-color.svg",
+        "bytedance-brand.svg",
+        "bytedance-color.svg",
+        "bytedance-text-cn.svg",
+        "bytedance-text.svg",
+        "bytedance.svg"
+      ]
+    },
+    {
+      "id": "capcut",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "capcut.svg",
+      "variants": [
+        "capcut-text.svg",
+        "capcut.svg"
+      ]
+    },
+    {
+      "id": "celestoai",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "celestoai-color.svg",
+      "variants": [
+        "celestoai-color.svg",
+        "celestoai-text.svg",
+        "celestoai.svg"
+      ]
+    },
+    {
+      "id": "centml",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "centml-color.svg",
+      "variants": [
+        "centml-brand-color.svg",
+        "centml-brand.svg",
+        "centml-color.svg",
+        "centml-text.svg",
+        "centml.svg"
+      ]
+    },
+    {
+      "id": "cerebras",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "cerebras-color.svg",
+      "variants": [
+        "cerebras-brand-color.svg",
+        "cerebras-brand.svg",
+        "cerebras-color.svg",
+        "cerebras-text.svg",
+        "cerebras.svg"
+      ]
+    },
+    {
+      "id": "chatglm",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "chatglm-color.svg",
+      "variants": [
+        "chatglm-color.svg",
+        "chatglm-text.svg",
+        "chatglm.svg"
+      ]
+    },
+    {
+      "id": "cheaperinference",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "cheaperinference.svg",
+      "variants": [
+        "cheaperinference-text.svg",
+        "cheaperinference.svg"
+      ]
+    },
+    {
+      "id": "cherrystudio",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "cherrystudio-color.svg",
+      "variants": [
+        "cherrystudio-color.svg",
+        "cherrystudio-text.svg",
+        "cherrystudio.svg"
+      ]
+    },
+    {
+      "id": "chutes",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "chutes.svg",
+      "variants": [
+        "chutes-text.svg",
+        "chutes.svg"
+      ]
+    },
+    {
+      "id": "civitai",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "civitai-color.svg",
+      "variants": [
+        "civitai-color.svg",
+        "civitai-text-color.svg",
+        "civitai-text.svg",
+        "civitai.svg"
+      ]
+    },
+    {
+      "id": "claude",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "claude-color.svg",
+      "variants": [
+        "claude-color.svg",
+        "claude-text.svg",
+        "claude.svg"
+      ]
+    },
+    {
+      "id": "claudecode",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "claudecode-color.svg",
+      "variants": [
+        "claudecode-color.svg",
+        "claudecode-text.svg",
+        "claudecode.svg"
+      ]
+    },
+    {
+      "id": "cline",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "cline.svg",
+      "variants": [
+        "cline-text.svg",
+        "cline.svg"
+      ]
+    },
+    {
+      "id": "clipdrop",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "clipdrop.svg",
+      "variants": [
+        "clipdrop-text.svg",
+        "clipdrop.svg"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "cloudflare-color.svg",
+      "variants": [
+        "cloudflare-color.svg",
+        "cloudflare-text.svg",
+        "cloudflare.svg"
+      ]
+    },
+    {
+      "id": "codebuddy",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "codebuddy-color.svg",
+      "variants": [
+        "codebuddy-color.svg",
+        "codebuddy-text.svg",
+        "codebuddy.svg"
+      ]
+    },
+    {
+      "id": "codeflicker",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "codeflicker-color.svg",
+      "variants": [
+        "codeflicker-color.svg",
+        "codeflicker-text.svg",
+        "codeflicker.svg"
+      ]
+    },
+    {
+      "id": "codegeex",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "codegeex-color.svg",
+      "variants": [
+        "codegeex-color.svg",
+        "codegeex-text.svg",
+        "codegeex.svg"
+      ]
+    },
+    {
+      "id": "codex",
+      "primary_style": "10-3d-mascot",
+      "alternate_styles": [],
+      "preferred": "codex-color.svg",
+      "variants": [
+        "codex-color.svg",
+        "codex-text.svg",
+        "codex.svg"
+      ]
+    },
+    {
+      "id": "cogvideo",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "cogvideo-color.svg",
+      "variants": [
+        "cogvideo-color.svg",
+        "cogvideo-text.svg",
+        "cogvideo.svg"
+      ]
+    },
+    {
+      "id": "cogview",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "cogview-color.svg",
+      "variants": [
+        "cogview-color.svg",
+        "cogview-text.svg",
+        "cogview.svg"
+      ]
+    },
+    {
+      "id": "cohere",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "cohere-color.svg",
+      "variants": [
+        "cohere-color.svg",
+        "cohere-text.svg",
+        "cohere.svg"
+      ]
+    },
+    {
+      "id": "colab",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "colab-color.svg",
+      "variants": [
+        "colab-color.svg",
+        "colab-text.svg",
+        "colab.svg"
+      ]
+    },
+    {
+      "id": "cometapi",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "cometapi-color.svg",
+      "variants": [
+        "cometapi-color.svg",
+        "cometapi-text.svg",
+        "cometapi.svg"
+      ]
+    },
+    {
+      "id": "comfyui",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "comfyui-color.svg",
+      "variants": [
+        "comfyui-color.svg",
+        "comfyui-text.svg",
+        "comfyui.svg"
+      ]
+    },
+    {
+      "id": "commanda",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "commanda-color.svg",
+      "variants": [
+        "commanda-color.svg",
+        "commanda-text.svg",
+        "commanda.svg"
+      ]
+    },
+    {
+      "id": "commandcode",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "commandcode.svg",
+      "variants": [
+        "commandcode-text.svg",
+        "commandcode.svg"
+      ]
+    },
+    {
+      "id": "copilot",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "copilot-color.svg",
+      "variants": [
+        "copilot-color.svg",
+        "copilot-text.svg",
+        "copilot.svg"
+      ]
+    },
+    {
+      "id": "copilotkit",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "copilotkit-color.svg",
+      "variants": [
+        "copilotkit-color.svg",
+        "copilotkit-text.svg",
+        "copilotkit.svg"
+      ]
+    },
+    {
+      "id": "coqui",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "coqui-color.svg",
+      "variants": [
+        "coqui-color.svg",
+        "coqui-text.svg",
+        "coqui.svg"
+      ]
+    },
+    {
+      "id": "coze",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "coze.svg",
+      "variants": [
+        "coze-text.svg",
+        "coze.svg"
+      ]
+    },
+    {
+      "id": "crewai",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "crewai-color.svg",
+      "variants": [
+        "crewai-brand-color.svg",
+        "crewai-brand.svg",
+        "crewai-color.svg",
+        "crewai-text.svg",
+        "crewai.svg"
+      ]
+    },
+    {
+      "id": "crusoe",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "crusoe-color.svg",
+      "variants": [
+        "crusoe-color.svg",
+        "crusoe-text.svg",
+        "crusoe.svg"
+      ]
+    },
+    {
+      "id": "cursor",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "cursor.svg",
+      "variants": [
+        "cursor-text.svg",
+        "cursor.svg"
+      ]
+    },
+    {
+      "id": "cybercut",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "cybercut.svg",
+      "variants": [
+        "cybercut-text.svg",
+        "cybercut.svg"
+      ]
+    },
+    {
+      "id": "dalle",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "dalle-color.svg",
+      "variants": [
+        "dalle-color.svg",
+        "dalle-text.svg",
+        "dalle.svg"
+      ]
+    },
+    {
+      "id": "dbrx",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "dbrx-color.svg",
+      "variants": [
+        "dbrx-brand-color.svg",
+        "dbrx-brand.svg",
+        "dbrx-color.svg",
+        "dbrx-text.svg",
+        "dbrx.svg"
+      ]
+    },
+    {
+      "id": "decart",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "decart-color.svg",
+      "variants": [
+        "decart-color.svg",
+        "decart-text.svg",
+        "decart.svg"
+      ]
+    },
+    {
+      "id": "deepai",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "deepai.svg",
+      "variants": [
+        "deepai-text.svg",
+        "deepai.svg"
+      ]
+    },
+    {
+      "id": "deepcogito",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "deepcogito-color.svg",
+      "variants": [
+        "deepcogito-color.svg",
+        "deepcogito-text.svg",
+        "deepcogito.svg"
+      ]
+    },
+    {
+      "id": "deepinfra",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "03-interlocking"
+      ],
+      "preferred": "deepinfra-color.svg",
+      "variants": [
+        "deepinfra-color.svg",
+        "deepinfra-text.svg",
+        "deepinfra.svg"
+      ]
+    },
+    {
+      "id": "deepl",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "deepl-color.svg",
+      "variants": [
+        "deepl-color.svg",
+        "deepl-text.svg",
+        "deepl.svg"
+      ]
+    },
+    {
+      "id": "deepmind",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "deepmind-color.svg",
+      "variants": [
+        "deepmind-color.svg",
+        "deepmind-text.svg",
+        "deepmind.svg"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "deepseek-color.svg",
+      "variants": [
+        "deepseek-color.svg",
+        "deepseek-text.svg",
+        "deepseek.svg"
+      ]
+    },
+    {
+      "id": "devin",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "devin-color.svg",
+      "variants": [
+        "devin-color.svg",
+        "devin-text.svg",
+        "devin.svg"
+      ]
+    },
+    {
+      "id": "dify",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "dify-color.svg",
+      "variants": [
+        "dify-color.svg",
+        "dify-text.svg",
+        "dify.svg"
+      ]
+    },
+    {
+      "id": "digitalocean",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "digitalocean.svg",
+      "variants": [
+        "digitalocean-text.svg",
+        "digitalocean.svg"
+      ]
+    },
+    {
+      "id": "doc2x",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "doc2x-color.svg",
+      "variants": [
+        "doc2x-color.svg",
+        "doc2x-text.svg",
+        "doc2x.svg"
+      ]
+    },
+    {
+      "id": "docsearch",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "docsearch-color.svg",
+      "variants": [
+        "docsearch-color.svg",
+        "docsearch-text.svg",
+        "docsearch.svg"
+      ]
+    },
+    {
+      "id": "dolphin",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "dolphin.svg",
+      "variants": [
+        "dolphin-text.svg",
+        "dolphin.svg"
+      ]
+    },
+    {
+      "id": "dothoosh",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "dothoosh-color.svg",
+      "variants": [
+        "dothoosh-color.svg",
+        "dothoosh-text.svg",
+        "dothoosh.svg"
+      ]
+    },
+    {
+      "id": "dotsstudio",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "dotsstudio.svg",
+      "variants": [
+        "dotsstudio-text.svg",
+        "dotsstudio.svg"
+      ]
+    },
+    {
+      "id": "doubao",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "doubao-color.svg",
+      "variants": [
+        "doubao-color.svg",
+        "doubao-text.svg",
+        "doubao.svg"
+      ]
+    },
+    {
+      "id": "dreammachine",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "dreammachine.svg",
+      "variants": [
+        "dreammachine-text.svg",
+        "dreammachine.svg"
+      ]
+    },
+    {
+      "id": "elevenlabs",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "elevenlabs.svg",
+      "variants": [
+        "elevenlabs-text.svg",
+        "elevenlabs.svg"
+      ]
+    },
+    {
+      "id": "elevenx",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "elevenx.svg",
+      "variants": [
+        "elevenx-text.svg",
+        "elevenx.svg"
+      ]
+    },
+    {
+      "id": "empiriolabs",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "empiriolabs-color.svg",
+      "variants": [
+        "empiriolabs-color.svg",
+        "empiriolabs-text.svg",
+        "empiriolabs.svg"
+      ]
+    },
+    {
+      "id": "essentialai",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "essentialai-color.svg",
+      "variants": [
+        "essentialai-color.svg",
+        "essentialai-text.svg",
+        "essentialai.svg"
+      ]
+    },
+    {
+      "id": "exa",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "exa-color.svg",
+      "variants": [
+        "exa-color.svg",
+        "exa-text.svg",
+        "exa.svg"
+      ]
+    },
+    {
+      "id": "fal",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "fal-color.svg",
+      "variants": [
+        "fal-color.svg",
+        "fal-text.svg",
+        "fal.svg"
+      ]
+    },
+    {
+      "id": "fastgpt",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "fastgpt-color.svg",
+      "variants": [
+        "fastgpt-color.svg",
+        "fastgpt-text.svg",
+        "fastgpt.svg"
+      ]
+    },
+    {
+      "id": "featherless",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "featherless-color.svg",
+      "variants": [
+        "featherless-color.svg",
+        "featherless-text.svg",
+        "featherless.svg"
+      ]
+    },
+    {
+      "id": "figma",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "figma-color.svg",
+      "variants": [
+        "figma-color.svg",
+        "figma-text.svg",
+        "figma.svg"
+      ]
+    },
+    {
+      "id": "firecrawl",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "firecrawl-color.svg",
+      "variants": [
+        "firecrawl-color.svg",
+        "firecrawl-text.svg",
+        "firecrawl.svg"
+      ]
+    },
+    {
+      "id": "fireworks",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "fireworks-color.svg",
+      "variants": [
+        "fireworks-color.svg",
+        "fireworks-text.svg",
+        "fireworks.svg"
+      ]
+    },
+    {
+      "id": "fishaudio",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "fishaudio.svg",
+      "variants": [
+        "fishaudio-text.svg",
+        "fishaudio.svg"
+      ]
+    },
+    {
+      "id": "flexai",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "flexai.svg",
+      "variants": [
+        "flexai-text.svg",
+        "flexai.svg"
+      ]
+    },
+    {
+      "id": "flora",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "flora.svg",
+      "variants": [
+        "flora-text.svg",
+        "flora.svg"
+      ]
+    },
+    {
+      "id": "flowith",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "flowith.svg",
+      "variants": [
+        "flowith-text.svg",
+        "flowith.svg"
+      ]
+    },
+    {
+      "id": "flux",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "flux.svg",
+      "variants": [
+        "flux-text.svg",
+        "flux.svg"
+      ]
+    },
+    {
+      "id": "friendli",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "friendli.svg",
+      "variants": [
+        "friendli-text.svg",
+        "friendli.svg"
+      ]
+    },
+    {
+      "id": "gemini",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "gemini-color.svg",
+      "variants": [
+        "gemini-color.svg",
+        "gemini-text.svg",
+        "gemini.svg"
+      ]
+    },
+    {
+      "id": "geminicli",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "geminicli-color.svg",
+      "variants": [
+        "geminicli-color.svg",
+        "geminicli-text.svg",
+        "geminicli.svg"
+      ]
+    },
+    {
+      "id": "gemma",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "gemma-color.svg",
+      "variants": [
+        "gemma-color.svg",
+        "gemma-text.svg",
+        "gemma.svg"
+      ]
+    },
+    {
+      "id": "giteeai",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "02-outline"
+      ],
+      "preferred": "giteeai.svg",
+      "variants": [
+        "giteeai-text.svg",
+        "giteeai.svg"
+      ]
+    },
+    {
+      "id": "github",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "github.svg",
+      "variants": [
+        "github-text.svg",
+        "github.svg"
+      ]
+    },
+    {
+      "id": "githubcopilot",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "githubcopilot.svg",
+      "variants": [
+        "githubcopilot-text.svg",
+        "githubcopilot.svg"
+      ]
+    },
+    {
+      "id": "glama",
+      "primary_style": "09-emblem",
+      "alternate_styles": [],
+      "preferred": "glama.svg",
+      "variants": [
+        "glama-text.svg",
+        "glama.svg"
+      ]
+    },
+    {
+      "id": "glif",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "glif.svg",
+      "variants": [
+        "glif-text.svg",
+        "glif.svg"
+      ]
+    },
+    {
+      "id": "glmv",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "glmv-color.svg",
+      "variants": [
+        "glmv-color.svg",
+        "glmv-text.svg",
+        "glmv.svg"
+      ]
+    },
+    {
+      "id": "gmicloud",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "08-pixel"
+      ],
+      "preferred": "gmicloud.svg",
+      "variants": [
+        "gmicloud-text.svg",
+        "gmicloud.svg"
+      ]
+    },
+    {
+      "id": "google",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "google-color.svg",
+      "variants": [
+        "google-brand-color.svg",
+        "google-brand.svg",
+        "google-color.svg",
+        "google.svg"
+      ]
+    },
+    {
+      "id": "googlecloud",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "googlecloud-color.svg",
+      "variants": [
+        "googlecloud-brand-color.svg",
+        "googlecloud-brand.svg",
+        "googlecloud-color.svg",
+        "googlecloud.svg"
+      ]
+    },
+    {
+      "id": "goose",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "goose.svg",
+      "variants": [
+        "goose-text.svg",
+        "goose.svg"
+      ]
+    },
+    {
+      "id": "gradio",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "gradio-color.svg",
+      "variants": [
+        "gradio-color.svg",
+        "gradio-text.svg",
+        "gradio.svg"
+      ]
+    },
+    {
+      "id": "greenpt",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "greenpt-color.svg",
+      "variants": [
+        "greenpt-color.svg",
+        "greenpt-text.svg",
+        "greenpt.svg"
+      ]
+    },
+    {
+      "id": "greptile",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "greptile-color.svg",
+      "variants": [
+        "greptile-color.svg",
+        "greptile-text.svg",
+        "greptile.svg"
+      ]
+    },
+    {
+      "id": "grok",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "grok.svg",
+      "variants": [
+        "grok-text.svg",
+        "grok.svg"
+      ]
+    },
+    {
+      "id": "grokbot",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "grokbot.svg",
+      "variants": [
+        "grokbot-text.svg",
+        "grokbot.svg"
+      ]
+    },
+    {
+      "id": "groq",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "05-letterform"
+      ],
+      "preferred": "groq.svg",
+      "variants": [
+        "groq-text.svg",
+        "groq.svg"
+      ]
+    },
+    {
+      "id": "hailuo",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "hailuo-color.svg",
+      "variants": [
+        "hailuo-color.svg",
+        "hailuo-text.svg",
+        "hailuo.svg"
+      ]
+    },
+    {
+      "id": "haiper",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "haiper.svg",
+      "variants": [
+        "haiper-text.svg",
+        "haiper.svg"
+      ]
+    },
+    {
+      "id": "happyhorse",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "happyhorse.svg",
+      "variants": [
+        "happyhorse-text.svg",
+        "happyhorse.svg"
+      ]
+    },
+    {
+      "id": "hedra",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "hedra.svg",
+      "variants": [
+        "hedra-text.svg",
+        "hedra.svg"
+      ]
+    },
+    {
+      "id": "hermesagent",
+      "primary_style": "09-emblem",
+      "alternate_styles": [],
+      "preferred": "hermesagent.svg",
+      "variants": [
+        "hermesagent-text.svg",
+        "hermesagent.svg"
+      ]
+    },
+    {
+      "id": "higress",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "higress-color.svg",
+      "variants": [
+        "higress-color.svg",
+        "higress-text.svg",
+        "higress.svg"
+      ]
+    },
+    {
+      "id": "huawei",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "04-radiant"
+      ],
+      "preferred": "huawei-color.svg",
+      "variants": [
+        "huawei-color.svg",
+        "huawei-text-cn.svg",
+        "huawei-text.svg",
+        "huawei.svg"
+      ]
+    },
+    {
+      "id": "huaweicloud",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "huaweicloud-color.svg",
+      "variants": [
+        "huaweicloud-color.svg",
+        "huaweicloud-text-cn.svg",
+        "huaweicloud-text.svg",
+        "huaweicloud.svg"
+      ]
+    },
+    {
+      "id": "huggingface",
+      "primary_style": "10-3d-mascot",
+      "alternate_styles": [],
+      "preferred": "huggingface-color.svg",
+      "variants": [
+        "huggingface-color.svg",
+        "huggingface-text.svg",
+        "huggingface.svg"
+      ]
+    },
+    {
+      "id": "hunyuan",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "hunyuan-color.svg",
+      "variants": [
+        "hunyuan-color.svg",
+        "hunyuan-text.svg",
+        "hunyuan.svg"
+      ]
+    },
+    {
+      "id": "hyperbolic",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "hyperbolic-color.svg",
+      "variants": [
+        "hyperbolic-color.svg",
+        "hyperbolic-text.svg",
+        "hyperbolic.svg"
+      ]
+    },
+    {
+      "id": "ibm",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "ibm.svg",
+      "variants": [
+        "ibm-text.svg",
+        "ibm.svg"
+      ]
+    },
+    {
+      "id": "ideogram",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "ideogram.svg",
+      "variants": [
+        "ideogram-text.svg",
+        "ideogram.svg"
+      ]
+    },
+    {
+      "id": "iflytekcloud",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "iflytekcloud-color.svg",
+      "variants": [
+        "iflytekcloud-color.svg",
+        "iflytekcloud-text.svg",
+        "iflytekcloud.svg"
+      ]
+    },
+    {
+      "id": "inception",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "inception.svg",
+      "variants": [
+        "inception-text.svg",
+        "inception.svg"
+      ]
+    },
+    {
+      "id": "inceptron",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "inceptron-color.svg",
+      "variants": [
+        "inceptron-color.svg",
+        "inceptron-text.svg",
+        "inceptron.svg"
+      ]
+    },
+    {
+      "id": "inference",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "inference.svg",
+      "variants": [
+        "inference-text.svg",
+        "inference.svg"
+      ]
+    },
+    {
+      "id": "infermatic",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "infermatic-color.svg",
+      "variants": [
+        "infermatic-color.svg",
+        "infermatic-text.svg",
+        "infermatic.svg"
+      ]
+    },
+    {
+      "id": "infinigence",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "infinigence-color.svg",
+      "variants": [
+        "infinigence-color.svg",
+        "infinigence-text-cn.svg",
+        "infinigence-text.svg",
+        "infinigence.svg"
+      ]
+    },
+    {
+      "id": "inflection",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "inflection.svg",
+      "variants": [
+        "inflection-text.svg",
+        "inflection.svg"
+      ]
+    },
+    {
+      "id": "internlm",
+      "primary_style": "09-emblem",
+      "alternate_styles": [],
+      "preferred": "internlm-color.svg",
+      "variants": [
+        "internlm-color.svg",
+        "internlm-text.svg",
+        "internlm.svg"
+      ]
+    },
+    {
+      "id": "ionet",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "ionet.svg",
+      "variants": [
+        "ionet-text.svg",
+        "ionet.svg"
+      ]
+    },
+    {
+      "id": "jimeng",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "jimeng-color.svg",
+      "variants": [
+        "jimeng-color.svg",
+        "jimeng-text.svg",
+        "jimeng.svg"
+      ]
+    },
+    {
+      "id": "jina",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "jina.svg",
+      "variants": [
+        "jina-text.svg",
+        "jina.svg"
+      ]
+    },
+    {
+      "id": "junie",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "junie-color.svg",
+      "variants": [
+        "junie-color.svg",
+        "junie-text.svg",
+        "junie.svg"
+      ]
+    },
+    {
+      "id": "kagi",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "kagi.svg",
+      "variants": [
+        "kagi-text.svg",
+        "kagi.svg"
+      ]
+    },
+    {
+      "id": "kilocode",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "kilocode.svg",
+      "variants": [
+        "kilocode-text.svg",
+        "kilocode.svg"
+      ]
+    },
+    {
+      "id": "kimi",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "kimi-color.svg",
+      "variants": [
+        "kimi-color.svg",
+        "kimi-text.svg",
+        "kimi.svg"
+      ]
+    },
+    {
+      "id": "kiro",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "kiro-color.svg",
+      "variants": [
+        "kiro-color.svg",
+        "kiro-text.svg",
+        "kiro.svg"
+      ]
+    },
+    {
+      "id": "kling",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "kling-color.svg",
+      "variants": [
+        "kling-color.svg",
+        "kling-text.svg",
+        "kling.svg"
+      ]
+    },
+    {
+      "id": "kluster",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "kluster-color.svg",
+      "variants": [
+        "kluster-color.svg",
+        "kluster-text.svg",
+        "kluster.svg"
+      ]
+    },
+    {
+      "id": "kolors",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "kolors-color.svg",
+      "variants": [
+        "kolors-color.svg",
+        "kolors-text.svg",
+        "kolors.svg"
+      ]
+    },
+    {
+      "id": "krea",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "krea.svg",
+      "variants": [
+        "krea-text.svg",
+        "krea.svg"
+      ]
+    },
+    {
+      "id": "kwaikat",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "kwaikat.svg",
+      "variants": [
+        "kwaikat-text-color.svg",
+        "kwaikat-text.svg",
+        "kwaikat.svg"
+      ]
+    },
+    {
+      "id": "kwaipilot",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "kwaipilot-color.svg",
+      "variants": [
+        "kwaipilot-color.svg",
+        "kwaipilot-text.svg",
+        "kwaipilot.svg"
+      ]
+    },
+    {
+      "id": "lambda",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "lambda.svg",
+      "variants": [
+        "lambda-text.svg",
+        "lambda.svg"
+      ]
+    },
+    {
+      "id": "langchain",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "langchain-color.svg",
+      "variants": [
+        "langchain-color.svg",
+        "langchain-text.svg",
+        "langchain.svg"
+      ]
+    },
+    {
+      "id": "langfuse",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "langfuse-color.svg",
+      "variants": [
+        "langfuse-color.svg",
+        "langfuse-text.svg",
+        "langfuse.svg"
+      ]
+    },
+    {
+      "id": "langgraph",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "langgraph-color.svg",
+      "variants": [
+        "langgraph-color.svg",
+        "langgraph-text.svg",
+        "langgraph.svg"
+      ]
+    },
+    {
+      "id": "langsmith",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "langsmith-color.svg",
+      "variants": [
+        "langsmith-color.svg",
+        "langsmith-text.svg",
+        "langsmith.svg"
+      ]
+    },
+    {
+      "id": "leptonai",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "leptonai-color.svg",
+      "variants": [
+        "leptonai-color.svg",
+        "leptonai-text.svg",
+        "leptonai.svg"
+      ]
+    },
+    {
+      "id": "lg",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "lg-color.svg",
+      "variants": [
+        "lg-color.svg",
+        "lg-text.svg",
+        "lg.svg"
+      ]
+    },
+    {
+      "id": "lightricks",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "06-organic"
+      ],
+      "preferred": "lightricks.svg",
+      "variants": [
+        "lightricks-text.svg",
+        "lightricks.svg"
+      ]
+    },
+    {
+      "id": "ling",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "ling-color.svg",
+      "variants": [
+        "ling-color.svg",
+        "ling-text.svg",
+        "ling.svg"
+      ]
+    },
+    {
+      "id": "liquid",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "liquid.svg",
+      "variants": [
+        "liquid-text.svg",
+        "liquid.svg"
+      ]
+    },
+    {
+      "id": "livekit",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "livekit-color.svg",
+      "variants": [
+        "livekit-color.svg",
+        "livekit-text.svg",
+        "livekit.svg"
+      ]
+    },
+    {
+      "id": "llamaindex",
+      "primary_style": "10-3d-mascot",
+      "alternate_styles": [],
+      "preferred": "llamaindex-color.svg",
+      "variants": [
+        "llamaindex-color.svg",
+        "llamaindex-text.svg",
+        "llamaindex.svg"
+      ]
+    },
+    {
+      "id": "llava",
+      "primary_style": "09-emblem",
+      "alternate_styles": [],
+      "preferred": "llava-color.svg",
+      "variants": [
+        "llava-color.svg",
+        "llava-text.svg",
+        "llava.svg"
+      ]
+    },
+    {
+      "id": "llmapi",
+      "primary_style": "09-emblem",
+      "alternate_styles": [],
+      "preferred": "llmapi-color.svg",
+      "variants": [
+        "llmapi-color.svg",
+        "llmapi-text.svg",
+        "llmapi.svg"
+      ]
+    },
+    {
+      "id": "llmgateway",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "llmgateway.svg",
+      "variants": [
+        "llmgateway-text.svg",
+        "llmgateway.svg"
+      ]
+    },
+    {
+      "id": "lmstudio",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "02-outline"
+      ],
+      "preferred": "lmstudio.svg",
+      "variants": [
+        "lmstudio-text.svg",
+        "lmstudio.svg"
+      ]
+    },
+    {
+      "id": "lobebase",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "lobebase-color.svg",
+      "variants": [
+        "lobebase-color.svg",
+        "lobebase-text.svg",
+        "lobebase.svg"
+      ]
+    },
+    {
+      "id": "lobehub",
+      "primary_style": "10-3d-mascot",
+      "alternate_styles": [],
+      "preferred": "lobehub-color.svg",
+      "variants": [
+        "lobehub-color.svg",
+        "lobehub-text.svg",
+        "lobehub.svg"
+      ]
+    },
+    {
+      "id": "lobot",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "lobot.svg",
+      "variants": [
+        "lobot-text.svg",
+        "lobot.svg"
+      ]
+    },
+    {
+      "id": "longcat",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "longcat-color.svg",
+      "variants": [
+        "longcat-color.svg",
+        "longcat-text.svg",
+        "longcat.svg"
+      ]
+    },
+    {
+      "id": "lovable",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "lovable-color.svg",
+      "variants": [
+        "lovable-color.svg",
+        "lovable-text.svg",
+        "lovable.svg"
+      ]
+    },
+    {
+      "id": "lovart",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "lovart.svg",
+      "variants": [
+        "lovart-text.svg",
+        "lovart.svg"
+      ]
+    },
+    {
+      "id": "luma",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "luma-color.svg",
+      "variants": [
+        "luma-color.svg",
+        "luma-text.svg",
+        "luma.svg"
+      ]
+    },
+    {
+      "id": "magic",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "magic.svg",
+      "variants": [
+        "magic-text.svg",
+        "magic.svg"
+      ]
+    },
+    {
+      "id": "magpie",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "magpie.svg",
+      "variants": [
+        "magpie-text.svg",
+        "magpie.svg"
+      ]
+    },
+    {
+      "id": "make",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "05-letterform"
+      ],
+      "preferred": "make-color.svg",
+      "variants": [
+        "make-color.svg",
+        "make-text.svg",
+        "make.svg"
+      ]
+    },
+    {
+      "id": "manus",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "manus.svg",
+      "variants": [
+        "manus-text.svg",
+        "manus.svg"
+      ]
+    },
+    {
+      "id": "mastra",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "mastra.svg",
+      "variants": [
+        "mastra-text.svg",
+        "mastra.svg"
+      ]
+    },
+    {
+      "id": "mcp",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "mcp.svg",
+      "variants": [
+        "mcp-text.svg",
+        "mcp.svg"
+      ]
+    },
+    {
+      "id": "mcpso",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "mcpso-color.svg",
+      "variants": [
+        "mcpso-color.svg",
+        "mcpso-text.svg",
+        "mcpso.svg"
+      ]
+    },
+    {
+      "id": "menlo",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "menlo-color.svg",
+      "variants": [
+        "menlo-color.svg",
+        "menlo-text.svg",
+        "menlo.svg"
+      ]
+    },
+    {
+      "id": "meshy",
+      "primary_style": "10-3d-mascot",
+      "alternate_styles": [],
+      "preferred": "meshy-color.svg",
+      "variants": [
+        "meshy-color.svg",
+        "meshy-text.svg",
+        "meshy.svg"
+      ]
+    },
+    {
+      "id": "meta",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "meta-color.svg",
+      "variants": [
+        "meta-brand-color.svg",
+        "meta-brand.svg",
+        "meta-color.svg",
+        "meta-text.svg",
+        "meta.svg"
+      ]
+    },
+    {
+      "id": "metaai",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "metaai-color.svg",
+      "variants": [
+        "metaai-color.svg",
+        "metaai-text.svg",
+        "metaai.svg"
+      ]
+    },
+    {
+      "id": "metagpt",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "metagpt.svg",
+      "variants": [
+        "metagpt-text.svg",
+        "metagpt.svg"
+      ]
+    },
+    {
+      "id": "microsoft",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "microsoft-color.svg",
+      "variants": [
+        "microsoft-color.svg",
+        "microsoft-text.svg",
+        "microsoft.svg"
+      ]
+    },
+    {
+      "id": "midjourney",
+      "primary_style": "09-emblem",
+      "alternate_styles": [],
+      "preferred": "midjourney.svg",
+      "variants": [
+        "midjourney-text.svg",
+        "midjourney.svg"
+      ]
+    },
+    {
+      "id": "minimax",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "minimax-color.svg",
+      "variants": [
+        "minimax-color.svg",
+        "minimax-text.svg",
+        "minimax.svg"
+      ]
+    },
+    {
+      "id": "mistral",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "mistral-color.svg",
+      "variants": [
+        "mistral-color.svg",
+        "mistral-text.svg",
+        "mistral.svg"
+      ]
+    },
+    {
+      "id": "modelscope",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "modelscope-color.svg",
+      "variants": [
+        "modelscope-color.svg",
+        "modelscope-text.svg",
+        "modelscope.svg"
+      ]
+    },
+    {
+      "id": "monica",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "monica-color.svg",
+      "variants": [
+        "monica-color.svg",
+        "monica-text.svg",
+        "monica.svg"
+      ]
+    },
+    {
+      "id": "moonshot",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "moonshot.svg",
+      "variants": [
+        "moonshot-text.svg",
+        "moonshot.svg"
+      ]
+    },
+    {
+      "id": "morph",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "08-pixel"
+      ],
+      "preferred": "morph-color.svg",
+      "variants": [
+        "morph-color.svg",
+        "morph-text.svg",
+        "morph.svg"
+      ]
+    },
+    {
+      "id": "moxt",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "moxt-color.svg",
+      "variants": [
+        "moxt-color.svg",
+        "moxt-text.svg",
+        "moxt.svg"
+      ]
+    },
+    {
+      "id": "muse",
+      "primary_style": "05-letterform",
+      "alternate_styles": [
+        "06-organic"
+      ],
+      "preferred": "muse-color.svg",
+      "variants": [
+        "muse-color.svg",
+        "muse-text.svg",
+        "muse.svg"
+      ]
+    },
+    {
+      "id": "myshell",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "myshell-color.svg",
+      "variants": [
+        "myshell-color.svg",
+        "myshell-text.svg",
+        "myshell.svg"
+      ]
+    },
+    {
+      "id": "n8n",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "n8n-color.svg",
+      "variants": [
+        "n8n-color.svg",
+        "n8n-text.svg",
+        "n8n.svg"
+      ]
+    },
+    {
+      "id": "nanobanana",
+      "primary_style": "10-3d-mascot",
+      "alternate_styles": [],
+      "preferred": "nanobanana-color.svg",
+      "variants": [
+        "nanobanana-color.svg",
+        "nanobanana-text.svg",
+        "nanobanana.svg"
+      ]
+    },
+    {
+      "id": "nebius",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "05-letterform"
+      ],
+      "preferred": "nebius.svg",
+      "variants": [
+        "nebius-text.svg",
+        "nebius.svg"
+      ]
+    },
+    {
+      "id": "newapi",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "newapi-color.svg",
+      "variants": [
+        "newapi-color.svg",
+        "newapi-text.svg",
+        "newapi.svg"
+      ]
+    },
+    {
+      "id": "nextbit",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "nextbit-color.svg",
+      "variants": [
+        "nextbit-color.svg",
+        "nextbit-text.svg",
+        "nextbit.svg"
+      ]
+    },
+    {
+      "id": "notebooklm",
+      "primary_style": "02-outline",
+      "alternate_styles": [
+        "05-letterform"
+      ],
+      "preferred": "notebooklm.svg",
+      "variants": [
+        "notebooklm-text.svg",
+        "notebooklm.svg"
+      ]
+    },
+    {
+      "id": "notion",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "notion.svg",
+      "variants": [
+        "notion-text.svg",
+        "notion.svg"
+      ]
+    },
+    {
+      "id": "nousresearch",
+      "primary_style": "09-emblem",
+      "alternate_styles": [],
+      "preferred": "nousresearch.svg",
+      "variants": [
+        "nousresearch-text.svg",
+        "nousresearch.svg"
+      ]
+    },
+    {
+      "id": "nova",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "nova-color.svg",
+      "variants": [
+        "nova-color.svg",
+        "nova-text.svg",
+        "nova.svg"
+      ]
+    },
+    {
+      "id": "novelai",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "novelai.svg",
+      "variants": [
+        "novelai-text.svg",
+        "novelai.svg"
+      ]
+    },
+    {
+      "id": "novita",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "novita-color.svg",
+      "variants": [
+        "novita-color.svg",
+        "novita-text.svg",
+        "novita.svg"
+      ]
+    },
+    {
+      "id": "nplcloud",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "nplcloud-color.svg",
+      "variants": [
+        "nplcloud-color.svg",
+        "nplcloud-text.svg",
+        "nplcloud.svg"
+      ]
+    },
+    {
+      "id": "nvidia",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "nvidia-color.svg",
+      "variants": [
+        "nvidia-color.svg",
+        "nvidia-text.svg",
+        "nvidia.svg"
+      ]
+    },
+    {
+      "id": "obsidian",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "obsidian-color.svg",
+      "variants": [
+        "obsidian-color.svg",
+        "obsidian-text.svg",
+        "obsidian.svg"
+      ]
+    },
+    {
+      "id": "ollama",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "ollama.svg",
+      "variants": [
+        "ollama-text.svg",
+        "ollama.svg"
+      ]
+    },
+    {
+      "id": "omlx",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "omlx.svg",
+      "variants": [
+        "omlx-text.svg",
+        "omlx.svg"
+      ]
+    },
+    {
+      "id": "openai",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "openai.svg",
+      "variants": [
+        "openai-text.svg",
+        "openai.svg"
+      ]
+    },
+    {
+      "id": "openchat",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "openchat-color.svg",
+      "variants": [
+        "openchat-color.svg",
+        "openchat-text.svg",
+        "openchat.svg"
+      ]
+    },
+    {
+      "id": "openclaw",
+      "primary_style": "10-3d-mascot",
+      "alternate_styles": [],
+      "preferred": "openclaw-color.svg",
+      "variants": [
+        "openclaw-color.svg",
+        "openclaw-text.svg",
+        "openclaw.svg"
+      ]
+    },
+    {
+      "id": "opencode",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "opencode.svg",
+      "variants": [
+        "opencode-text.svg",
+        "opencode.svg"
+      ]
+    },
+    {
+      "id": "openhands",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "openhands-color.svg",
+      "variants": [
+        "openhands-color.svg",
+        "openhands-text.svg",
+        "openhands.svg"
+      ]
+    },
+    {
+      "id": "openhuman",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "openhuman.svg",
+      "variants": [
+        "openhuman-text.svg",
+        "openhuman.svg"
+      ]
+    },
+    {
+      "id": "openrouter",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "openrouter-color.svg",
+      "variants": [
+        "openrouter-color.svg",
+        "openrouter-text.svg",
+        "openrouter.svg"
+      ]
+    },
+    {
+      "id": "openwebui",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "openwebui.svg",
+      "variants": [
+        "openwebui-text.svg",
+        "openwebui.svg"
+      ]
+    },
+    {
+      "id": "palm",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "palm-color.svg",
+      "variants": [
+        "palm-color.svg",
+        "palm-text.svg",
+        "palm.svg"
+      ]
+    },
+    {
+      "id": "parasail",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "parasail.svg",
+      "variants": [
+        "parasail-text.svg",
+        "parasail.svg"
+      ]
+    },
+    {
+      "id": "perceptron",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "perceptron.svg",
+      "variants": [
+        "perceptron-text.svg",
+        "perceptron.svg"
+      ]
+    },
+    {
+      "id": "perplexity",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "perplexity-color.svg",
+      "variants": [
+        "perplexity-color.svg",
+        "perplexity-text.svg",
+        "perplexity.svg"
+      ]
+    },
+    {
+      "id": "phala",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "phala-color.svg",
+      "variants": [
+        "phala-color.svg",
+        "phala-text.svg",
+        "phala.svg"
+      ]
+    },
+    {
+      "id": "phidata",
+      "primary_style": "05-letterform",
+      "alternate_styles": [
+        "08-pixel"
+      ],
+      "preferred": "phidata-color.svg",
+      "variants": [
+        "phidata-color.svg",
+        "phidata-text.svg",
+        "phidata.svg"
+      ]
+    },
+    {
+      "id": "phind",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "phind.svg",
+      "variants": [
+        "phind-text.svg",
+        "phind.svg"
+      ]
+    },
+    {
+      "id": "pi",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "pi.svg",
+      "variants": [
+        "pi-text.svg",
+        "pi.svg"
+      ]
+    },
+    {
+      "id": "pika",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [
+        "08-pixel"
+      ],
+      "preferred": "pika.svg",
+      "variants": [
+        "pika-text.svg",
+        "pika.svg"
+      ]
+    },
+    {
+      "id": "pixverse",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "pixverse-color.svg",
+      "variants": [
+        "pixverse-color.svg",
+        "pixverse-text.svg",
+        "pixverse.svg"
+      ]
+    },
+    {
+      "id": "player2",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "05-letterform"
+      ],
+      "preferred": "player2-color.svg",
+      "variants": [
+        "player2-color.svg",
+        "player2-text.svg",
+        "player2.svg"
+      ]
+    },
+    {
+      "id": "poe",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "poe-color.svg",
+      "variants": [
+        "poe-color.svg",
+        "poe-text.svg",
+        "poe.svg"
+      ]
+    },
+    {
+      "id": "pollinations",
+      "primary_style": "09-emblem",
+      "alternate_styles": [],
+      "preferred": "pollinations.svg",
+      "variants": [
+        "pollinations-text.svg",
+        "pollinations.svg"
+      ]
+    },
+    {
+      "id": "poolside",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "poolside-color.svg",
+      "variants": [
+        "poolside-color.svg",
+        "poolside-text.svg",
+        "poolside.svg"
+      ]
+    },
+    {
+      "id": "ppio",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "ppio-color.svg",
+      "variants": [
+        "ppio-color.svg",
+        "ppio-text-cn.svg",
+        "ppio-text.svg",
+        "ppio.svg"
+      ]
+    },
+    {
+      "id": "prunaai",
+      "primary_style": "10-3d-mascot",
+      "alternate_styles": [],
+      "preferred": "prunaai-color.svg",
+      "variants": [
+        "prunaai-color.svg",
+        "prunaai-text.svg",
+        "prunaai.svg"
+      ]
+    },
+    {
+      "id": "pydanticai",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "pydanticai-color.svg",
+      "variants": [
+        "pydanticai-color.svg",
+        "pydanticai-text.svg",
+        "pydanticai.svg"
+      ]
+    },
+    {
+      "id": "qingyan",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "qingyan-color.svg",
+      "variants": [
+        "qingyan-color.svg",
+        "qingyan-text.svg",
+        "qingyan.svg"
+      ]
+    },
+    {
+      "id": "qiniu",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "qiniu-color.svg",
+      "variants": [
+        "qiniu-color.svg",
+        "qiniu-text.svg",
+        "qiniu.svg"
+      ]
+    },
+    {
+      "id": "qoder",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "qoder-color.svg",
+      "variants": [
+        "qoder-color.svg",
+        "qoder-text.svg",
+        "qoder.svg"
+      ]
+    },
+    {
+      "id": "qwen",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "qwen-color.svg",
+      "variants": [
+        "qwen-color.svg",
+        "qwen-text.svg",
+        "qwen.svg"
+      ]
+    },
+    {
+      "id": "railway",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "railway.svg",
+      "variants": [
+        "railway-text.svg",
+        "railway.svg"
+      ]
+    },
+    {
+      "id": "recraft",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "recraft.svg",
+      "variants": [
+        "recraft-text.svg",
+        "recraft.svg"
+      ]
+    },
+    {
+      "id": "reflection",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "06-organic"
+      ],
+      "preferred": "reflection-color.svg",
+      "variants": [
+        "reflection-color.svg",
+        "reflection-text.svg",
+        "reflection.svg"
+      ]
+    },
+    {
+      "id": "reka",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "05-letterform"
+      ],
+      "preferred": "reka.svg",
+      "variants": [
+        "reka-text.svg",
+        "reka.svg"
+      ]
+    },
+    {
+      "id": "relace",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "relace.svg",
+      "variants": [
+        "relace-text.svg",
+        "relace.svg"
+      ]
+    },
+    {
+      "id": "replicate",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "replicate.svg",
+      "variants": [
+        "replicate-brand.svg",
+        "replicate-text.svg",
+        "replicate.svg"
+      ]
+    },
+    {
+      "id": "replit",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "08-pixel"
+      ],
+      "preferred": "replit-color.svg",
+      "variants": [
+        "replit-color.svg",
+        "replit-text.svg",
+        "replit.svg"
+      ]
+    },
+    {
+      "id": "reve",
+      "primary_style": "09-emblem",
+      "alternate_styles": [],
+      "preferred": "reve.svg",
+      "variants": [
+        "reve-text.svg",
+        "reve.svg"
+      ]
+    },
+    {
+      "id": "roocode",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "roocode.svg",
+      "variants": [
+        "roocode-text.svg",
+        "roocode.svg"
+      ]
+    },
+    {
+      "id": "rsshub",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "06-organic"
+      ],
+      "preferred": "rsshub-color.svg",
+      "variants": [
+        "rsshub-color.svg",
+        "rsshub-text.svg",
+        "rsshub.svg"
+      ]
+    },
+    {
+      "id": "runway",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "runway.svg",
+      "variants": [
+        "runway-text.svg",
+        "runway.svg"
+      ]
+    },
+    {
+      "id": "rwkv",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "rwkv-color.svg",
+      "variants": [
+        "rwkv-color.svg",
+        "rwkv-text.svg",
+        "rwkv.svg"
+      ]
+    },
+    {
+      "id": "sakana",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "sakana-color.svg",
+      "variants": [
+        "sakana-color.svg",
+        "sakana-text.svg",
+        "sakana.svg"
+      ]
+    },
+    {
+      "id": "sambanova",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "sambanova-color.svg",
+      "variants": [
+        "sambanova-color.svg",
+        "sambanova-text.svg",
+        "sambanova.svg"
+      ]
+    },
+    {
+      "id": "search1api",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "search1api-color.svg",
+      "variants": [
+        "search1api-color.svg",
+        "search1api-text.svg",
+        "search1api.svg"
+      ]
+    },
+    {
+      "id": "searchapi",
+      "primary_style": "02-outline",
+      "alternate_styles": [
+        "07-pictorial"
+      ],
+      "preferred": "searchapi.svg",
+      "variants": [
+        "searchapi-text.svg",
+        "searchapi.svg"
+      ]
+    },
+    {
+      "id": "searxng",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "searxng-color.svg",
+      "variants": [
+        "searxng-color.svg",
+        "searxng-text.svg",
+        "searxng.svg"
+      ]
+    },
+    {
+      "id": "sensenova",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "sensenova-color.svg",
+      "variants": [
+        "sensenova-brand-color.svg",
+        "sensenova-brand.svg",
+        "sensenova-color.svg",
+        "sensenova-text.svg",
+        "sensenova.svg"
+      ]
+    },
+    {
+      "id": "siliconcloud",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "03-interlocking"
+      ],
+      "preferred": "siliconcloud-color.svg",
+      "variants": [
+        "siliconcloud-color.svg",
+        "siliconcloud-text.svg",
+        "siliconcloud.svg"
+      ]
+    },
+    {
+      "id": "sillytavern",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "sillytavern-color.svg",
+      "variants": [
+        "sillytavern-color.svg",
+        "sillytavern-text.svg",
+        "sillytavern.svg"
+      ]
+    },
+    {
+      "id": "skywork",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "skywork-color.svg",
+      "variants": [
+        "skywork-color.svg",
+        "skywork-text.svg",
+        "skywork.svg"
+      ]
+    },
+    {
+      "id": "slock",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "slock.svg",
+      "variants": [
+        "slock-text.svg",
+        "slock.svg"
+      ]
+    },
+    {
+      "id": "smithery",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "smithery-color.svg",
+      "variants": [
+        "smithery-color.svg",
+        "smithery-text.svg",
+        "smithery.svg"
+      ]
+    },
+    {
+      "id": "snowflake",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "snowflake-color.svg",
+      "variants": [
+        "snowflake-color.svg",
+        "snowflake-text.svg",
+        "snowflake.svg"
+      ]
+    },
+    {
+      "id": "sophnet",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "sophnet-color.svg",
+      "variants": [
+        "sophnet-color.svg",
+        "sophnet-text.svg",
+        "sophnet.svg"
+      ]
+    },
+    {
+      "id": "sora",
+      "primary_style": "10-3d-mascot",
+      "alternate_styles": [],
+      "preferred": "sora-color.svg",
+      "variants": [
+        "sora-color.svg",
+        "sora-text.svg",
+        "sora.svg"
+      ]
+    },
+    {
+      "id": "spark",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "spark-color.svg",
+      "variants": [
+        "spark-color.svg",
+        "spark-text.svg",
+        "spark.svg"
+      ]
+    },
+    {
+      "id": "speedai",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "speedai-color.svg",
+      "variants": [
+        "speedai-color.svg",
+        "speedai-text.svg",
+        "speedai.svg"
+      ]
+    },
+    {
+      "id": "stability",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "stability-color.svg",
+      "variants": [
+        "stability-brand-color.svg",
+        "stability-brand.svg",
+        "stability-color.svg",
+        "stability-text.svg",
+        "stability.svg"
+      ]
+    },
+    {
+      "id": "statecloud",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "statecloud-color.svg",
+      "variants": [
+        "statecloud-color.svg",
+        "statecloud-text.svg",
+        "statecloud.svg"
+      ]
+    },
+    {
+      "id": "stepfun",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "08-pixel"
+      ],
+      "preferred": "stepfun-color.svg",
+      "variants": [
+        "stepfun-color.svg",
+        "stepfun-text.svg",
+        "stepfun.svg"
+      ]
+    },
+    {
+      "id": "straico",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "straico-color.svg",
+      "variants": [
+        "straico-color.svg",
+        "straico-text.svg",
+        "straico.svg"
+      ]
+    },
+    {
+      "id": "streamlake",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "streamlake-color.svg",
+      "variants": [
+        "streamlake-color.svg",
+        "streamlake-text.svg",
+        "streamlake.svg"
+      ]
+    },
+    {
+      "id": "sub2api",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "sub2api-color.svg",
+      "variants": [
+        "sub2api-color.svg",
+        "sub2api-text.svg",
+        "sub2api.svg"
+      ]
+    },
+    {
+      "id": "submodel",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "submodel-color.svg",
+      "variants": [
+        "submodel-color.svg",
+        "submodel-text.svg",
+        "submodel.svg"
+      ]
+    },
+    {
+      "id": "suno",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "suno.svg",
+      "variants": [
+        "suno-text.svg",
+        "suno.svg"
+      ]
+    },
+    {
+      "id": "sync",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "sync.svg",
+      "variants": [
+        "sync-text.svg",
+        "sync.svg"
+      ]
+    },
+    {
+      "id": "tabbit",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "tabbit-color.svg",
+      "variants": [
+        "tabbit-color.svg",
+        "tabbit-text.svg",
+        "tabbit.svg"
+      ]
+    },
+    {
+      "id": "targon",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "targon-color.svg",
+      "variants": [
+        "targon-color.svg",
+        "targon-text.svg",
+        "targon.svg"
+      ]
+    },
+    {
+      "id": "tavily",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "tavily-color.svg",
+      "variants": [
+        "tavily-color.svg",
+        "tavily-text.svg",
+        "tavily.svg"
+      ]
+    },
+    {
+      "id": "tencent",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "05-letterform"
+      ],
+      "preferred": "tencent-color.svg",
+      "variants": [
+        "tencent-brand-color.svg",
+        "tencent-brand.svg",
+        "tencent-color.svg",
+        "tencent-text-cn.svg",
+        "tencent-text.svg",
+        "tencent.svg"
+      ]
+    },
+    {
+      "id": "tencentcloud",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "tencentcloud-color.svg",
+      "variants": [
+        "tencentcloud-color.svg",
+        "tencentcloud-text.svg",
+        "tencentcloud.svg"
+      ]
+    },
+    {
+      "id": "tiangong",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "tiangong-color.svg",
+      "variants": [
+        "tiangong-color.svg",
+        "tiangong-text.svg",
+        "tiangong.svg"
+      ]
+    },
+    {
+      "id": "tii",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "05-letterform"
+      ],
+      "preferred": "tii-color.svg",
+      "variants": [
+        "tii-color.svg",
+        "tii-text.svg",
+        "tii.svg"
+      ]
+    },
+    {
+      "id": "together",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "together-color.svg",
+      "variants": [
+        "together-brand-color.svg",
+        "together-brand.svg",
+        "together-color.svg",
+        "together-text.svg",
+        "together.svg"
+      ]
+    },
+    {
+      "id": "topazlabs",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "08-pixel"
+      ],
+      "preferred": "topazlabs.svg",
+      "variants": [
+        "topazlabs-text.svg",
+        "topazlabs.svg"
+      ]
+    },
+    {
+      "id": "trae",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "trae-color.svg",
+      "variants": [
+        "trae-color.svg",
+        "trae-text.svg",
+        "trae.svg"
+      ]
+    },
+    {
+      "id": "tripo",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "tripo-color.svg",
+      "variants": [
+        "tripo-color.svg",
+        "tripo-text.svg",
+        "tripo.svg"
+      ]
+    },
+    {
+      "id": "turix",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "turix.svg",
+      "variants": [
+        "turix-text.svg",
+        "turix.svg"
+      ]
+    },
+    {
+      "id": "typesafeai",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "typesafeai.svg",
+      "variants": [
+        "typesafeai-text.svg",
+        "typesafeai.svg"
+      ]
+    },
+    {
+      "id": "udio",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "udio-color.svg",
+      "variants": [
+        "udio-color.svg",
+        "udio-text.svg",
+        "udio.svg"
+      ]
+    },
+    {
+      "id": "unionalpha",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "unionalpha-color.svg",
+      "variants": [
+        "unionalpha-color.svg",
+        "unionalpha-text.svg",
+        "unionalpha.svg"
+      ]
+    },
+    {
+      "id": "unsloth",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "unsloth-color.svg",
+      "variants": [
+        "unsloth-color.svg",
+        "unsloth-text.svg",
+        "unsloth.svg"
+      ]
+    },
+    {
+      "id": "unstructured",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "unstructured-color.svg",
+      "variants": [
+        "unstructured-color.svg",
+        "unstructured-text.svg",
+        "unstructured.svg"
+      ]
+    },
+    {
+      "id": "upstage",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "upstage-color.svg",
+      "variants": [
+        "upstage-color.svg",
+        "upstage-text.svg",
+        "upstage.svg"
+      ]
+    },
+    {
+      "id": "v0",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "v0.svg",
+      "variants": [
+        "v0.svg"
+      ]
+    },
+    {
+      "id": "vectorizerai",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "vectorizerai.svg",
+      "variants": [
+        "vectorizerai-text.svg",
+        "vectorizerai.svg"
+      ]
+    },
+    {
+      "id": "venice",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "venice-color.svg",
+      "variants": [
+        "venice-color.svg",
+        "venice-text.svg",
+        "venice.svg"
+      ]
+    },
+    {
+      "id": "vercel",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "vercel.svg",
+      "variants": [
+        "vercel-text.svg",
+        "vercel.svg"
+      ]
+    },
+    {
+      "id": "vertexai",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "vertexai-color.svg",
+      "variants": [
+        "vertexai-color.svg",
+        "vertexai-text.svg",
+        "vertexai.svg"
+      ]
+    },
+    {
+      "id": "vidu",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [],
+      "preferred": "vidu-color.svg",
+      "variants": [
+        "vidu-color.svg",
+        "vidu-text.svg",
+        "vidu.svg"
+      ]
+    },
+    {
+      "id": "viggle",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "viggle.svg",
+      "variants": [
+        "viggle-text.svg",
+        "viggle.svg"
+      ]
+    },
+    {
+      "id": "vllm",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "vllm-color.svg",
+      "variants": [
+        "vllm-color.svg",
+        "vllm-text.svg",
+        "vllm.svg"
+      ]
+    },
+    {
+      "id": "volcengine",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "volcengine-color.svg",
+      "variants": [
+        "volcengine-color.svg",
+        "volcengine-text.svg",
+        "volcengine.svg"
+      ]
+    },
+    {
+      "id": "voyage",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "05-letterform"
+      ],
+      "preferred": "voyage-color.svg",
+      "variants": [
+        "voyage-color.svg",
+        "voyage-text.svg",
+        "voyage.svg"
+      ]
+    },
+    {
+      "id": "wafer",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "wafer.svg",
+      "variants": [
+        "wafer-text.svg",
+        "wafer.svg"
+      ]
+    },
+    {
+      "id": "wandb",
+      "primary_style": "08-pixel",
+      "alternate_styles": [],
+      "preferred": "wandb-color.svg",
+      "variants": [
+        "wandb-color.svg",
+        "wandb-text.svg",
+        "wandb.svg"
+      ]
+    },
+    {
+      "id": "wavespeed",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "06-organic"
+      ],
+      "preferred": "wavespeed.svg",
+      "variants": [
+        "wavespeed-text.svg",
+        "wavespeed.svg"
+      ]
+    },
+    {
+      "id": "wenxin",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "wenxin-color.svg",
+      "variants": [
+        "wenxin-color.svg",
+        "wenxin-text.svg",
+        "wenxin.svg"
+      ]
+    },
+    {
+      "id": "windsurf",
+      "primary_style": "02-outline",
+      "alternate_styles": [],
+      "preferred": "windsurf.svg",
+      "variants": [
+        "windsurf-text.svg",
+        "windsurf.svg"
+      ]
+    },
+    {
+      "id": "workbuddy",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "workbuddy-color.svg",
+      "variants": [
+        "workbuddy-color.svg",
+        "workbuddy-text.svg",
+        "workbuddy.svg"
+      ]
+    },
+    {
+      "id": "workersai",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "workersai-color.svg",
+      "variants": [
+        "workersai-color.svg",
+        "workersai-text.svg",
+        "workersai.svg"
+      ]
+    },
+    {
+      "id": "worldrouter",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "worldrouter.svg",
+      "variants": [
+        "worldrouter-text.svg",
+        "worldrouter.svg"
+      ]
+    },
+    {
+      "id": "xai",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "xai.svg",
+      "variants": [
+        "xai-text.svg",
+        "xai.svg"
+      ]
+    },
+    {
+      "id": "xiaomimimo",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "xiaomimimo.svg",
+      "variants": [
+        "xiaomimimo-text.svg",
+        "xiaomimimo.svg"
+      ]
+    },
+    {
+      "id": "xinference",
+      "primary_style": "03-interlocking",
+      "alternate_styles": [
+        "04-radiant"
+      ],
+      "preferred": "xinference-color.svg",
+      "variants": [
+        "xinference-color.svg",
+        "xinference-text.svg",
+        "xinference.svg"
+      ]
+    },
+    {
+      "id": "xpay",
+      "primary_style": "01-geometric",
+      "alternate_styles": [
+        "04-radiant"
+      ],
+      "preferred": "xpay-color.svg",
+      "variants": [
+        "xpay-color.svg",
+        "xpay-text.svg",
+        "xpay.svg"
+      ]
+    },
+    {
+      "id": "xuanyuan",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "xuanyuan-color.svg",
+      "variants": [
+        "xuanyuan-color.svg",
+        "xuanyuan-text.svg",
+        "xuanyuan.svg"
+      ]
+    },
+    {
+      "id": "yandex",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "yandex.svg",
+      "variants": [
+        "yandex-text.svg",
+        "yandex.svg"
+      ]
+    },
+    {
+      "id": "yi",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "yi-color.svg",
+      "variants": [
+        "yi-color.svg",
+        "yi-text.svg",
+        "yi.svg"
+      ]
+    },
+    {
+      "id": "youmind",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "youmind.svg",
+      "variants": [
+        "youmind-text.svg",
+        "youmind.svg"
+      ]
+    },
+    {
+      "id": "yuanbao",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [
+        "09-emblem"
+      ],
+      "preferred": "yuanbao-color.svg",
+      "variants": [
+        "yuanbao-color.svg",
+        "yuanbao-text.svg",
+        "yuanbao.svg"
+      ]
+    },
+    {
+      "id": "zai",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "zai.svg",
+      "variants": [
+        "zai-text.svg",
+        "zai.svg"
+      ]
+    },
+    {
+      "id": "zapier",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "zapier-color.svg",
+      "variants": [
+        "zapier-color.svg",
+        "zapier-text.svg",
+        "zapier.svg"
+      ]
+    },
+    {
+      "id": "zeabur",
+      "primary_style": "01-geometric",
+      "alternate_styles": [],
+      "preferred": "zeabur-color.svg",
+      "variants": [
+        "zeabur-color.svg",
+        "zeabur-text.svg",
+        "zeabur.svg"
+      ]
+    },
+    {
+      "id": "zencoder",
+      "primary_style": "06-organic",
+      "alternate_styles": [],
+      "preferred": "zencoder-color.svg",
+      "variants": [
+        "zencoder-color.svg",
+        "zencoder-text.svg",
+        "zencoder.svg"
+      ]
+    },
+    {
+      "id": "zenmux",
+      "primary_style": "07-pictorial",
+      "alternate_styles": [],
+      "preferred": "zenmux.svg",
+      "variants": [
+        "zenmux-text.svg",
+        "zenmux.svg"
+      ]
+    },
+    {
+      "id": "zeroone",
+      "primary_style": "05-letterform",
+      "alternate_styles": [],
+      "preferred": "zeroone-color.svg",
+      "variants": [
+        "zeroone-color.svg",
+        "zeroone-text.svg",
+        "zeroone.svg"
+      ]
+    },
+    {
+      "id": "zhipu",
+      "primary_style": "04-radiant",
+      "alternate_styles": [],
+      "preferred": "zhipu-color.svg",
+      "variants": [
+        "zhipu-color.svg",
+        "zhipu-text.svg",
+        "zhipu.svg"
+      ]
+    }
+  ]
+}
